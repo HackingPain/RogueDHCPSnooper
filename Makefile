@@ -1,4 +1,4 @@
-# Makefile for RougeDHCPSnooper
+# Makefile for RogueDHCPSnooper
 
 .PHONY: help install test clean lint run setup dev-install
 
@@ -16,7 +16,7 @@ help:
 
 # Install package and dependencies
 install:
-	@echo "Installing RougeDHCPSnooper..."
+	@echo "Installing RogueDHCPSnooper..."
 	pip3 install -r requirements.txt
 	pip3 install .
 

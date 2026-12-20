@@ -1,4 +1,4 @@
-# RougeDHCPSnooper
+# RogueDHCPSnooper
 A Python-based rogue DHCP server detection tool for network security monitoring.
 
 ## Features

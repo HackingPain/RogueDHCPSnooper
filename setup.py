@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Setup script for RougeDHCPSnooper
+Setup script for RogueDHCPSnooper
 """
 
 from setuptools import setup, find_packages
@@ -12,14 +12,14 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
     requirements = [line.strip() for line in fh if line.strip() and not line.startswith("#")]
 
 setup(
-    name="rouge-dhcp-snooper",
+    name="rogue-dhcp-snooper",
     version="1.0.0",
     author="Network Security Tool",
     author_email="security@example.com",
     description="A Python-based rogue DHCP server detection tool for network security monitoring",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/rouge-dhcp-snooper",
+    url="https://github.com/HackingPain/RogueDHCPSnooper",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",

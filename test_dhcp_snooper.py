@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unit tests for RougeDHCPSnooper
+Unit tests for RogueDHCPSnooper
 """
 
 import unittest
@@ -120,12 +120,12 @@ class TestDHCPSnooper(unittest.TestCase):
 class TestDHCPSnooperIntegration(unittest.TestCase):
     """Integration tests for DHCPSnooper"""
     
-    @patch('dhcp_snooper.get_if_raw_hwaddr')
+    @patch('dhcp_snooper.get_if_hwaddr')
     @patch('dhcp_snooper.srp')
     def test_create_dhcp_discover_packet(self, mock_srp, mock_get_hw):
         """Test DHCP discover packet creation"""
         # Mock hardware address
-        mock_get_hw.return_value = (None, b'\xaa\xbb\xcc\xdd\xee\xff')
+        mock_get_hw.return_value = 'aa:bb:cc:dd:ee:ff'
         
         snooper = DHCPSnooper()
         packet = snooper.create_dhcp_discover("eth0")
