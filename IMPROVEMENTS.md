@@ -1,7 +1,7 @@
-# RougeDHCPSnooper Project Improvements
+# RogueDHCPSnooper Project Improvements
 
 ## Overview
-This document outlines the comprehensive improvements made to the RougeDHCPSnooper project to transform it from a documentation-only concept into a fully functional, professional-grade network security tool.
+This document outlines the comprehensive improvements made to the RogueDHCPSnooper project to transform it from a documentation-only concept into a fully functional, professional-grade network security tool.
 
 ## Major Improvements
 
@@ -139,7 +139,7 @@ python3 -m unittest test_dhcp_snooper.py
 - **Performance Metrics**: Monitoring and optimization tools
 
 ## Conclusion
-The RougeDHCPSnooper project has been transformed from a concept document into a production-ready network security tool. The improvements focus on:
+The RogueDHCPSnooper project has been transformed from a concept document into a working network security tool. The improvements focus on:
 
 - **Functionality**: Complete feature implementation
 - **Reliability**: Robust error handling and testing
@@ -147,4 +147,4 @@ The RougeDHCPSnooper project has been transformed from a concept document into a
 - **Security**: Best practices and proper privilege handling
 - **Maintainability**: Clean code structure and comprehensive documentation
 
-This tool can now be deployed in enterprise environments for real-world DHCP security monitoring and rogue server detection.
+Test it on a lab network before relying on it.

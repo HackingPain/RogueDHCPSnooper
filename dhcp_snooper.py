@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-RougeDHCPSnooper - A Python-based rogue DHCP server detection tool
+RogueDHCPSnooper - A Python-based rogue DHCP server detection tool
 Author: Network Security Tool
 License: Educational and authorized security testing purposes only
 """
@@ -27,7 +27,8 @@ try:
     from scapy.layers.l2 import Ether  # type: ignore
     from scapy.sendrecv import srp  # type: ignore
     from scapy.config import conf  # type: ignore
-    from scapy.arch import get_if_raw_hwaddr  # type: ignore
+    from scapy.arch import get_if_hwaddr  # type: ignore
+    from scapy.utils import mac2str  # type: ignore
 except ImportError:
     print("Scapy is not installed on your system.")
     print("Try using: sudo pip3 install scapy")
@@ -135,7 +136,7 @@ class DHCPSnooper:
         """Create a DHCP Discover packet for the specified interface"""
         try:
             # Get hardware address for the interface
-            hw_addr = get_if_raw_hwaddr(interface)[1]
+            hw_addr = mac2str(get_if_hwaddr(interface))
             
             # Create DHCP Discover packet
             dhcp_discover = (
